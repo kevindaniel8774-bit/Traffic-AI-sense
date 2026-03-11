@@ -1,0 +1,90 @@
+AI Traffic Monitoring System - Product Requirements Document (PRD)
+
+1. Executive Summary
+
+Objective: Build a web-based AI system that accepts MP4 uploads and performs vehicle and pedestrian monitoring.
+
+The system detects, tracks, and counts cars, bikes, and pedestrians.
+
+Outputs include processed video with bounding boxes and downloadable analytics (JSON/CSV).
+
+2. Scope
+
+In Scope:
+
+- MP4 video upload interface
+
+- AI-based detection and tracking
+
+- Per-class and per-lane counting
+
+- Processed annotated video output
+
+- Downloadable CSV/JSON reports
+
+Out of Scope (Phase 1):
+
+- Live CCTV streaming
+
+- Face recognition or license plate recognition
+
+- Automated law enforcement integration
+
+3. Functional Requirements
+
+Upload System:
+
+- Accept MP4 files up to configurable size limit.
+
+- Validate file format and display upload progress.
+
+Processing Pipeline:
+
+- Object detection (car, motorcycle, bicycle, bus, truck, person).
+
+- Multi-object tracking to prevent double counting.
+
+- Line-crossing logic for accurate counting.
+
+- Generate annotated video output.
+
+Outputs:
+
+- Total counts per category.
+
+- Per-lane breakdown.
+
+- Downloadable CSV and JSON reports.
+
+4. Non-Functional Requirements
+
+- Minimum 90% detection accuracy under normal conditions.
+
+- Scalable architecture for multiple concurrent uploads.
+
+- Secure file handling and authentication.
+
+- Logging and monitoring for production reliability.
+
+5. System Architecture Overview
+
+- Frontend: Upload UI + Dashboard
+
+- Backend API: Handles uploads and job management
+
+- AI Worker: Performs detection, tracking, counting
+
+- Database: Stores metadata and aggregated stats
+
+- Object Storage: Stores uploaded and processed videos
+
+6. Milestones
+
+Phase 1: Upload + Basic Detection
+
+Phase 2: Tracking + Line Counting
+
+Phase 3: Dashboard + Reports
+
+Phase 4: Optimization + Deployment
+
